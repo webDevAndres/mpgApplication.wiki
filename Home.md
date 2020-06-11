@@ -27,7 +27,6 @@ The CSS begins with the `*` selector, I used this to set the padding and margin 
 
 Following the `*` selector I applied styles to the body, main element, h1 element, label element and input element. By looking at the CSS we can see that I changed fonts, colors, backgrounds, padding, alignments and width etc..
 
-I had to do some experimenting with the text boxes to get them to line up, all this is guess work and looking up examples online on how to align labels and text boxes.
 
 ## The JavaScript
 To start
