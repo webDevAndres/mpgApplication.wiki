@@ -29,4 +29,15 @@ Following the `*` selector I applied styles to the body, main element, h1 elemen
 
 
 ## The JavaScript
-To start
+**code**:
+[`use strict`](https://www.w3schools.com/js/js_strict.asp)
+[`Function Expression`](https://developer.mozilla.org/en-US/docs/web/JavaScript/Reference/Operators/function)
+[`toFixed()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toFixed)
+[``]()
+***
+
+The JavaScript is embedded in the head section inside a script element. At first you will see the `use strict` directive which makes it easier to write secure JS code by throwing errors. For example, with strict mode you cannot use variables that have not been declared. Following the strict directive is a function expression that returns the id of an element. I used this because it is easier to type $ instead of document.getElementById() each time I wanted to get the id of an element.
+
+Next, we have the function expression that calculates the MPG. This function takes two arguments one for miles and one for gallons. Then to get the mpg we have to divide the miles by the gallons used and store the result in a variable. Next, we need to account for decimal places so we need to round the result to one decimal place. To do that, we needed to apply the tofixed() method of the number object to the mpg variable and store that result in another variable. Lastly, we need to return the mpg value otherwise the function expression will not return a value and the result will be undefined.
+
+The following function expression will process the entries that the user inputs after pressing the calculate button. When the user is done entering information, inside this function, we need to first grab the variables an
