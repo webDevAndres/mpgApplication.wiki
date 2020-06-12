@@ -33,7 +33,8 @@ Following the `*` selector I applied styles to the body, main element, h1 elemen
 [`use strict`](https://www.w3schools.com/js/js_strict.asp)
 [`Function Expression`](https://developer.mozilla.org/en-US/docs/web/JavaScript/Reference/Operators/function)
 [`toFixed()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toFixed)
-[`parseFloat`]()
+[`parseFloat`](https://www.w3schools.com/jsref/jsref_parsefloat.asp#:~:text=The%20parseFloat()%20function%20parses,number%2C%20not%20as%20a%20string.)
+[`if else conditional statement`](https://www.w3schools.com/js/js_if_else.asp)
 [`Js Best Practices`](https://www.w3schools.com/js/js_best_practices.asp)
 [`JS Style guide`](https://www.w3schools.com/js/js_conventions.asp)
 ***
